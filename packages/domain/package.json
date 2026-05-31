@@ -1,0 +1,24 @@
+{
+  "name": "@notification-preferences/domain",
+  "version": "1.0.0",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "test": "jest",
+    "clean": "rimraf build",
+    "build": "tsc -b",
+    "rebuild": "npm run clean && npm run build"
+  },
+  "dependencies": {
+    "@notification-preferences/common": "^1.0.0",
+    "@notification-preferences/interfaces": "^1.0.0",
+    "luxon": "^3.5.0"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.4.2",
+    "jest": "^29.7.0",
+    "rimraf": "^5.0.5",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.2.2"
+  }
+}

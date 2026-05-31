@@ -1,0 +1,16 @@
+{
+  "name": "@notification-preferences/interfaces",
+  "version": "1.0.0",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "test": "echo \"no tests\" && exit 0",
+    "clean": "rimraf build",
+    "build": "tsc -b",
+    "rebuild": "npm run clean && npm run build"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.5",
+    "typescript": "^5.2.2"
+  }
+}

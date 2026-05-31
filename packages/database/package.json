@@ -1,0 +1,23 @@
+{
+  "name": "@notification-preferences/database",
+  "version": "1.0.0",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "test": "echo \"no tests\" && exit 0",
+    "clean": "rimraf build",
+    "build": "tsc -b",
+    "rebuild": "npm run clean && npm run build",
+    "migration:run": "typeorm-ts-node-commonjs -d src/common/ormconfig.ts migration:run",
+    "migration:revert": "typeorm-ts-node-commonjs -d src/common/ormconfig.ts migration:revert"
+  },
+  "dependencies": {
+    "@notification-preferences/config": "^1.0.0",
+    "@notification-preferences/interfaces": "^1.0.0",
+    "typeorm": "^0.3.20"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.5",
+    "typescript": "^5.2.2"
+  }
+}
